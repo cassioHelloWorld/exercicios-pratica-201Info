@@ -1,4 +1,4 @@
-package godofwar;
+package arena;
 
 import utils.Input;
 
@@ -13,6 +13,6 @@ public class Main {
         g1.defender();
 
         //verificando vida
-        Input.msgGui(g1.getNome());
+        Input.msgGui("Vida:"+g1.getVida() + "");
     }
 }

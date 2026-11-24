@@ -1,4 +1,4 @@
-package godofwar;
+package arena;
 
 import utils.Input;
 

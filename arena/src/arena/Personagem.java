@@ -1,5 +1,7 @@
 package arena;
 
+import utils.Input;
+
 public class Personagem {
     //atributos
     protected String nome;
@@ -11,6 +13,10 @@ public class Personagem {
     }
 
     //metodos
+    public void atacar(Personagem alvo){
+        Input.msgGui(nome+" ataca");
+        alvo.vida -= 10;
+    }
     public void receberDano(int dano) {
         vida = vida - dano;
     }

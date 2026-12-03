@@ -8,9 +8,20 @@ public class Mago extends Personagem {
         super(nome);
     }
 
-    //sobrescrevendo metodos
+    //metodos
+
     @Override
-    public void habilidadeEspecial(){
-        Input.msgGui(nome+"...some!");
+    public void receberDano(int dano) {
+        if (vida - dano > 0) {
+            vida -= dano;
+        } else {
+            vida = 0;
+        }
+
+    }
+
+    @Override
+    public void habilidadeEspecial() {
+        Input.msgGui(nome + "...some!");
     }
 }

@@ -13,9 +13,20 @@ public class Guerreira extends Personagem {
     }
 
     //metodos
-    public void defender(){
+
+    @Override
+    public void receberDano(int dano) {
+        if (vida - dano > 0) {
+            vida -= dano;
+        } else {
+            vida = 0;
+        }
+
+    }
+
+    public void defender() {
         this.escudo -= 1;
-        Input.msgGui(nome+" defende!");
+        Input.msgGui(nome + " defende!");
     }
 
     //set e get

@@ -18,7 +18,7 @@ public abstract class Personagem {
 
 
     //metodos
-    public void atacar(Personagem alvo) {
+    public final void atacar(Personagem alvo) {
         Input.msgGui(nome + " ataca");
         alvo.vida -= 10;
     }

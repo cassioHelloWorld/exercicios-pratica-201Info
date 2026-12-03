@@ -2,7 +2,7 @@ package arena;
 
 import utils.Input;
 
-public class Arqueiro extends Personagem {
+public class Arqueiro extends Personagem implements Atacavel {
 
     //construtor
     public Arqueiro(String nome) {
@@ -10,9 +10,23 @@ public class Arqueiro extends Personagem {
     }
 
     //metodos
+
+
     @Override
-    public void atacar(Personagem alvo){
-        alvo.vida -= 10;
-        Input.msgGui(nome+" dispara!");
+    public void receberDano(int dano) {
+        if (vida - dano > 0) {
+            vida -= dano;
+        } else {
+            vida = 0;
+        }
+
     }
+
+    //APÓS TORNAR -ATACAR- FINAL
+
+    //@Override
+    //public void atacar(Personagem alvo){
+    //alvo.vida -= 10;
+    //Input.msgGui(nome+" dispara!");
+
 }

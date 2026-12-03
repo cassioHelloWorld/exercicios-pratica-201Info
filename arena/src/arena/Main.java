@@ -14,7 +14,7 @@ public class Main {
         );
 
         //instanciando alvo
-        Personagem alvo = new Personagem("Noob");
+        Personagem alvo = new Curandeira("Noob");
 
         //atacando todos
         for(Personagem p: equipe){
@@ -24,12 +24,27 @@ public class Main {
         //mostrar vida
         Input.msgGui("A vida do alvo eh "+alvo.getVida());
 
-        //teste atividade
+        //teste atividade polimorfismo
 
         //esta compila!
-        //Personagem p = new Curandeira("ana");
+        //Personagem p = new Curandeira("Ana");
 
         //esta da erro!
         //Curandeira c = new Personagem ("Ana");
+
+
+        //teste atividade interface e abstract
+
+        //não compila mais!
+        //Personagem p = new Personagem ("Ana");
+
+        //testando contador static
+        Input.msgGui("total de personagens:"+Personagem.total);
+
+        //mudando id
+        Guerreira alexia = new Guerreira("alexia");
+
+        //dá erro!
+        //alexia.id = 5;
     }
 }

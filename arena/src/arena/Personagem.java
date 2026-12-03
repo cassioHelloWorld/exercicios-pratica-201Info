@@ -2,26 +2,40 @@ package arena;
 
 import utils.Input;
 
-public class Personagem {
+public abstract class Personagem {
     //atributos
     protected String nome;
     protected int vida = 100;
+    public static int total = 0;
+    public final int id;
 
     //construtor
     public Personagem(String nome) {
         this.nome = nome;
+        total += 1;
+        this.id = total;
     }
 
+
     //metodos
-    public void atacar(Personagem alvo){
-        Input.msgGui(nome+" ataca");
+    public void atacar(Personagem alvo) {
+        Input.msgGui(nome + " ataca");
         alvo.vida -= 10;
     }
+
     public void receberDano(int dano) {
         vida = vida - dano;
     }
 
+    public void habilidadeEspecial() {
+
+
+    }
     //sets e gets
+
+    public int getId() {
+        return id;
+    }
 
     public String getNome() {
         return nome;

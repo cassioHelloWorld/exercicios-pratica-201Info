@@ -44,6 +44,7 @@ public class Main {
         //mudando id
         Guerreira alexia = new Guerreira("alexia");
 
+
         //dá erro!
         //alexia.id = 5;
     }
